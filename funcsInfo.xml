@@ -1,0 +1,11 @@
+<function name="func1" return="int">
+	<parameter dtype="int" />
+	<parameter dtype="float" />
+	<parameter dtype="*int" />
+	<parameter dtype="bool" />
+</function>
+<function name="func2" return="float">
+</function>
+<function name="func3" return="int">
+	<parameter dtype="int" />
+</function>

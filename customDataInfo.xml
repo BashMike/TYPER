@@ -1,0 +1,15 @@
+<customData name="A" type="struct" namespaceStr="">
+	<parents>
+		<parent name="B"/>
+	</parents>
+</customData>
+
+<customData name="B" type="struct" namespaceStr="">
+	<parents>
+	</parents>
+</customData>
+
+<customData name="C" type="struct" namespaceStr="">
+	<parents>
+	</parents>
+</customData>

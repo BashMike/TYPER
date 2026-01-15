@@ -1,0 +1,13 @@
+<enum name="Hello">
+	<enumerator name="A" />
+	<enumerator name="B" />
+	<enumerator name="C" />
+</enum>
+<enum name="_3H">
+	<enumerator name="G" />
+	<enumerator name="I" />
+</enum>
+<enum name="Frog">
+	<enumerator name="T" />
+	<enumerator name="N" />
+</enum>
